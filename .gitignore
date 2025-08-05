@@ -1,3 +1,7 @@
+# project specific
+./adjacent_dict/dicts/
+./homework-4-24/word-length/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
